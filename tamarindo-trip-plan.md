@@ -6,9 +6,15 @@ Trip research for a group of 6–7 (all beginner surfers), Sat Aug 22 – Sun Au
 
 ---
 
-## Timing fact that shapes everything
+## Timing reality check — group is up at 10:30–11 a.m.
 
-Green season: mornings are typically sunny with clean offshore surf; rain, when it comes, usually lands ~2 p.m. for 1–2 hours ([costaricavibes](https://www.costaricavibes.com/weather-tamarindo/)). Morning slots for surf and ATVs are the ones that sell out.
+Green-season conventional wisdom is "do everything at 8 a.m." (sunny mornings, offshore surf, rain ~2 p.m. for 1–2 hrs — [costaricavibes](https://www.costaricavibes.com/weather-tamarindo/)). For a late-rising group, what actually matters:
+
+- **Afternoon slots exist and book easier** — Iguana Surf runs lessons at **1 p.m. and 3 p.m.** daily ([source](https://iguanasurf.net/tamarindo-surf-lessons/)); Native's Way has a **2:30 p.m. Tamarindo pickup** for its second ATV departure ([source](https://nativeswaycostarica.com/tour-item/tamarindo-atv-tour/)).
+- **For beginner surf, tide beats time of day** — mid-to-high tide is what matters; give the school an earliest-start time and let them pick the hour ([source](https://www.saltysmilesurf.com/post/best-time-to-surf-in-tamarindo-a-complete-guide-for-beginners-families-first-time-surfers)). Afternoon wind chop matters to intermediates, not first-timers.
+- **Rain risk is real but discounted this year** — this El Niño August is forecast 60–70% drier than normal in Guanacaste ([IMN via Infobae](https://www.infobae.com/costa-rica/2026/07/19/costa-rica-se-prepara-para-una-sequia-con-70-menos-de-lluvia-en-el-pacifico-norte-segun-expertos/)). ATV tours run rain or shine — mud is the fun version. Hard rule: lightning clears the water mid-lesson.
+- **Free cancellation is worth more to this group** — afternoon booking + GetYourGuide's ~24 h free cancellation means a washed-out afternoon costs nothing ([source](https://www.getyourguide.com/tamarindo-l995/quad-atv-tours-tc38/)).
+- **Crazy Monkey's "Sexy Sunday" pool party starts 1:30 p.m.** — fits the wake-up schedule as-is.
 
 ---
 
@@ -25,7 +31,7 @@ Every school handles 6–7 by splitting across instructors at the per-person gro
 | **Blue Trailz** | $50–60 [likely outdated] ([source](https://costaricajourneys.com/?p=5437)) | $80–100 | $10–15/hr [verify] | Third-party pricing, unknown vintage. +506 2653-1705. |
 | **Kelly's Surf Shop** | "from $130" — almost certainly private rate [unverified] ([source](https://forevervacation.com/tamarindo/kellys-surf-shop)) | — | $10/day [likely outdated] | Schedules lessons around tides. |
 
-**Pick:** Tamarindo Surf School ($50 with full kit) or Iguana Surf ($56 + tax with the rental perk). Morning slots book out first; let the school set the hour by tide (beginners want mid-to-high). Viator benchmark: from $45–50 ([source](https://www.viator.com/Tamarindo-tours/Surfing-Lessons/d24763-g26051-c32014)).
+**Pick:** Tamarindo Surf School ($50 with full kit) or Iguana Surf ($56 + tax with the rental perk — and Iguana's 1 p.m./3 p.m. slots fit a late-rising group). Give the school an earliest start and let them set the hour by tide (beginners want mid-to-high). Viator benchmark: from $45–50 ([source](https://www.viator.com/Tamarindo-tours/Surfing-Lessons/d24763-g26051-c32014)).
 
 ---
 
@@ -96,8 +102,8 @@ A different bar "owns" each night. The trip's nights: **Saturday** is the big on
 
 ## Book-now checklist
 
-- [ ] Surf lesson (morning slot) — WhatsApp Iguana (+506 8800-7873) or Tamarindo Surf School; ask for a 6–7-person rate, let them set the hour by tide
-- [ ] ATV tour (8:00–8:30 a.m. departures) — Native's Way (+506 4000-3826) or GetYourGuide private group (free cancellation)
+- [ ] Surf lesson (1 p.m. / 3 p.m. slots) — WhatsApp Iguana (+506 8800-7873) or Tamarindo Surf School; ask for a 6–7-person rate, give an earliest start, let them set the hour by tide
+- [ ] ATV tour (afternoon departure) — Native's Way 2:30 p.m. pickup (+506 4000-3826) or GetYourGuide private group (free cancellation)
 - [ ] Golf carts ×2, Aug 22–23 — Golf Carts Tamarindo (~$200 total); drivers 21+, physical licenses
 - [ ] Dinner reservations for 7 — El Mercadito (+506 8804-1530), Nogui's, or Pangas
 - [ ] Check El Garito's Saturday Aug 22 lineup (closed Sundays)
