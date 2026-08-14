@@ -18,6 +18,26 @@ Green-season conventional wisdom is "do everything at 8 a.m." (sunny mornings, o
 
 ---
 
+## Operator vetting — who checks out
+
+Every shortlisted company was verified on: (1) real and currently operating, (2) well-rated, (3) reviewed by verifiable humans (verified-booking reviews on Viator/GYG, reviews spread over years naming specific guides, real negatives with owner responses).
+
+| Company | Verdict | Evidence |
+|---|---|---|
+| Iguana Surf | **SOLID** | Since 1989; ~2,825 verified-booking [Viator reviews](https://www.viator.com/tours/Tamarindo/Surf-Lessons-in-Tamarindo/d24763-8153P1); ~790+ TripAdvisor reviews 2012–2026 naming instructors. Real gripe: crowded group lessons. |
+| Witch's Rock Surf Camp | **SOLID** | Since 2001; ~910+ TripAdvisor reviews 4.0–4.5 ([source](https://www.tripadvisor.com/Hotel_Review-g309253-d622125-Reviews-Witch_s_Rock_Surf_Camp-Tamarindo_Province_of_Guanacaste.html)); ~483 recent 4/5-star Google reviews. |
+| Frijoles Locos | **SOLID** | Since 2007; 5.0 from ~190 verified [Viator reviews](https://www.viator.com/tours/Playa-Flamingo/Frijoles-Locos-Surf-lessons/d24471-108080P1); no complaints found. |
+| Tamarindo Surf School (surftamarindo.net) | **CAUTION** | No verifiable address/phone/socials/reviews for the domain; related [TripAdvisor entity](https://www.tripadvisor.com/Attraction_Review-g309253-d2208671-Reviews-Tamarindo_Surf_School-Tamarindo_Province_of_Guanacaste.html) has a closure + ownership-change history incl. a prepaid customer arriving to a closed shop. **Don't prepay.** |
+| Native's Way (ATV + carts) | **SOLID** | 12+ yrs; ~4,041 [TripAdvisor reviews](https://www.tripadvisor.com/Attraction_Review-g309253-d3850231-Reviews-Native_s_Way-Tamarindo_Province_of_Guanacaste.html) — largest on this list; no accident reports. Get the cancellation window in writing. |
+| 506 Transfers & Tours (GYG ATV operator) | **SOLID** | 4.9/5 from 74 verified [GYG reviews](https://www.getyourguide.com/tamarindo-l995/tamarindo-private-atv-or-buggy-beach-adventure-t706882/), 96% perfect; TripAdvisor Traveler's Choice; safety-briefing praise; zero complaints found. |
+| Earth Gear & Eco Carts | **OK** | Native's Way's cart brand; only cart company with zero deposit complaints found ([source](https://www.tripadvisor.com/Attraction_Review-g8304887-d19512969-Reviews-Earth_Gear_Golf_Cart_Rental_Tamarindo-Playa_Langosta_Tamarindo_Province_of_Guan.html)); small review base (~20–30). |
+| ATV Tamarindo / Action Tours | **OK–CAUTION** | Real, 672 TA reviews, but ranked #48/305; documented injury dispute and an "unsafe UTV" review ([source](https://www.tripadvisor.com/Attraction_Review-g309253-d3392921-Reviews-Action_Tours-Tamarindo_Province_of_Guanacaste.html)); same owner as Golf Carts Tamarindo. |
+| Golf Carts Tamarindo | **CAUTION** | Prepaid multi-cart reservations cancelled on arrival, bank-forced refund, $60→$80 bait-and-switch ([source](https://www.tripadvisor.com/ShowUserReviews-g309253-d18971930-r945489446-Golf_Carts_Tamarindo-Tamarindo_Province_of_Guanacaste.html)); terms list $700/cart deposit. |
+| Paradise Cart Rentals | **AVOID** | TripAdvisor 2.9/5, 30 of 64 "Terrible" ([source](https://www.tripadvisor.com/Attraction_Review-g309253-d20867783-Reviews-Paradise_Cart_Rentals-Tamarindo_Province_of_Guanacaste.html)): undelivered prepaid wedding carts, double-charging. |
+| Fourtrax / Tamarindo Surf & Tours | **OK** | Both real; TS&T review base only from ~2023; "Fourtrax" name collides with unrelated Quepos/La Fortuna companies — check which outfit a review is about. |
+
+---
+
 ## Surf lessons (all-beginner group of 6–7)
 
 Every school handles 6–7 by splitting across instructors at the per-person group rate; none advertises a big-group discount — ask on WhatsApp. Late August is prime season: consistent S/SW swell, 82°F water, no wetsuit ([Witch's Rock](https://www.witchsrocksurfcamp.com/when-is-the-best-time-to-surf-tamarindo)).
@@ -31,7 +51,7 @@ Every school handles 6–7 by splitting across instructors at the per-person gro
 | **Blue Trailz** | $50–60 [likely outdated] ([source](https://costaricajourneys.com/?p=5437)) | $80–100 | $10–15/hr [verify] | Third-party pricing, unknown vintage. +506 2653-1705. |
 | **Kelly's Surf Shop** | "from $130" — almost certainly private rate [unverified] ([source](https://forevervacation.com/tamarindo/kellys-surf-shop)) | — | $10/day [likely outdated] | Schedules lessons around tides. |
 
-**Pick:** Tamarindo Surf School ($50 with full kit) or Iguana Surf ($56 + tax with the rental perk — and Iguana's 1 p.m./3 p.m. slots fit a late-rising group). Give the school an earliest start and let them set the hour by tide (beginners want mid-to-high). Viator benchmark: from $45–50 ([source](https://www.viator.com/Tamarindo-tours/Surfing-Lessons/d24763-g26051-c32014)).
+**Pick (revised after vetting):** Iguana Surf ($56 + tax) — best-verified operator in town, 1 p.m./3 p.m. slots fit a late-rising group, 50%-off rental perk afterward. Witch's Rock is the alternate. Tamarindo Surf School's $50 rate failed verification — skip it or never prepay. Give the school an earliest start and let them set the hour by tide (beginners want mid-to-high). Viator benchmark: from $45–50 ([source](https://www.viator.com/Tamarindo-tours/Surfing-Lessons/d24763-g26051-c32014)).
 
 ---
 
@@ -46,7 +66,7 @@ Every school handles 6–7 by splitting across instructors at the per-person gro
 | **Pura Aventura ATV + zipline** | ~$125–130/pp [verify] ([source](https://www.travelersuniverse.com/atv-zipline-combo-tour-from-tamarindo-or-conchal/)) | — | ~3 hr+ | Park ~20 min away. +506 2658-0781. |
 | **Hacienda Pinilla** | $80 + 13% [possibly stale] ([source](https://www.luxuryvillashaciendapinilla.com/tours-and-adventures/atv/)) | $95 + 13% | 2 hr | Free Tamarindo-area pickup. |
 
-**Pick:** Native's Way $85/pp single ($55/pp doubling up), or GetYourGuide ~$90–100/pp for free cancellation + private group. Self-drive rentals (RAD Rentals, ATV Rental Tamarindo) are quote-only via WhatsApp [verify].
+**Pick (vetting-confirmed):** Native's Way $85/pp single ($55/pp doubling up) — 12+ yrs, ~4,000 reviews, clean safety record — or 506 Transfers on GetYourGuide (~$90–100/pp, 4.9/5 verified, free cancellation, private group). Vetting downgraded ATV Tamarindo/Action Tours (#48/305 ranking, injury dispute) — same price, worse record. Self-drive rentals are quote-only via WhatsApp [verify].
 
 ---
 
@@ -62,7 +82,7 @@ Street-legal and everywhere in town; normal traffic laws incl. DUI ([source](htt
 | **Earth Gear & Eco Carts** | $80/day (promo $64) ([source](https://www.earthgeartamarindo.com/tour-item/tamarindo_golf_cart_rental/)) | $110/day (promo $88) | **25+** · license + passport · $500 | Strictest; $20/hr late fee. |
 | **Easy Rent Golf Carts** | quote-only [verify] ([source](https://easyrentgolfcartscr.com/)) | quote-only | 21+ · $500/cart | WhatsApp +506 8519 6761. |
 
-**Pick:** two 4-seaters from Golf Carts Tamarindo (≈$200 total). A 6-seater only fits 6, so a party of 7 needs a second cart anyway. Note: "Cool Rides," "Tamacarts," "Beach Carts CR" don't appear to exist.
+**Pick (revised after vetting):** Earth Gear — the only cart company with a clean complaint record — $80/day per 4-seater or $110 for the 6-seater (promos $64/$88). Catch: drivers must be **25+** with license and passport. If nobody's 25+, Native's Way's own carts ($75/$100 + tax; terms unconfirmed, ask). Golf Carts Tamarindo's $50/day isn't worth the documented prepaid-cancellation risk for fixed dates; Paradise is a hard avoid. A party of 7 needs two carts either way. Note: "Cool Rides," "Tamacarts," "Beach Carts CR" don't appear to exist.
 
 ---
 
@@ -102,9 +122,9 @@ A different bar "owns" each night. The trip's nights: **Saturday** is the big on
 
 ## Book-now checklist
 
-- [ ] Surf lesson (1 p.m. / 3 p.m. slots) — WhatsApp Iguana (+506 8800-7873) or Tamarindo Surf School; ask for a 6–7-person rate, give an earliest start, let them set the hour by tide
-- [ ] ATV tour (afternoon departure) — Native's Way 2:30 p.m. pickup (+506 4000-3826) or GetYourGuide private group (free cancellation)
-- [ ] Golf carts ×2, Aug 22–23 — Golf Carts Tamarindo (~$200 total); drivers 21+, physical licenses
+- [ ] Surf lesson (1 p.m. / 3 p.m. slots) — WhatsApp Iguana (+506 8800-7873); ask for a 6–7-person rate, give an earliest start, let them set the hour by tide
+- [ ] ATV tour (afternoon departure) — Native's Way 2:30 p.m. pickup (+506 4000-3826) or 506 Transfers' private group on GetYourGuide (free cancellation)
+- [ ] Golf carts ×2, Aug 22–23 — Earth Gear (drivers 25+, license + passport, ~$160–220 total) or Native's Way carts if no one's 25+; get the cancellation window in writing
 - [ ] Dinner reservations for 7 — El Mercadito (+506 8804-1530), Nogui's, or Pangas
 - [ ] Check El Garito's Saturday Aug 22 lineup (closed Sundays)
 - [ ] Re-check forecast Aug 19–20
