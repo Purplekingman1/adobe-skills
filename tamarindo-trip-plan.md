@@ -1,29 +1,14 @@
 # Tamarindo Weekend — Aug 22–23, 2026
 
-Trip research for a group of 6–7 (all beginner surfers), Fri Aug 22 – Sat Aug 23. Researched Aug 14, 2026. Every price is cited; anything that couldn't be verified is flagged **[verify]** rather than guessed. Costa Rica adds 13% IVA to most tour prices unless stated as included. Exchange rate ~₡450–454/USD ([source](https://www.exchangerates.org.uk/USD-CRC-exchange-rate-history.html)).
+Trip research for a group of 6–7 (all beginner surfers), Sat Aug 22 – Sun Aug 23. Researched Aug 14, 2026. Every price is cited; anything that couldn't be verified is flagged **[verify]** rather than guessed. Costa Rica adds 13% IVA to most tour prices unless stated as included. Exchange rate ~₡450–454/USD ([source](https://www.exchangerates.org.uk/USD-CRC-exchange-rate-history.html)).
 
 **Weather headline:** Costa Rica's IMN forecasts a strong El Niño with a 60–70% rainfall deficit in Guanacaste for Aug–Oct and temps 1.5–2°C above average — expect drier and hotter than normal green-season stats, with any rain as short intense bursts ([Infobae/IMN, Jul 2026](https://www.infobae.com/costa-rica/2026/07/19/costa-rica-se-prepara-para-una-sequia-con-70-menos-de-lluvia-en-el-pacifico-norte-segun-expertos/)).
 
 ---
 
-## The shape of the weekend
+## Timing fact that shapes everything
 
-Green-season rule: everything outdoors happens in the morning. Rain, when it comes, usually lands ~2 p.m. for 1–2 hours ([costaricavibes](https://www.costaricavibes.com/weather-tamarindo/)).
-
-**Friday, Aug 22**
-- Morning — golf cart pickup, then group surf lesson (school sets the hour by tide; beginners want mid-to-high tide)
-- Lunch — casado at a soda (~$6–7)
-- 5–7 pm — El Be! Beach Club happy hour ($4 cocktails), sunset ~5:50
-- Dinner — El Mercadito food hall
-- 9 pm+ — **Crazy Monkey Bar** (Friday is its night, ~$5–8 cover) → Sharky's 2-for-1 bomb shots late
-
-**Saturday, Aug 23**
-- 8:00–8:30 am — ATV tour departure (done before the rain)
-- Brunch — La Bodega (~$5 omelet)
-- Afternoon — beach; discounted board rentals for anyone hooked (50% off at Iguana after a lesson)
-- 4–7 pm — Volcano Brewing happy hour (2-for-1 drafts)
-- Dinner — Nogui's or Pangas (reserve for 7)
-- 11 pm+ — **Pacifico "Wild Night"** (no cover reported) + Sharky's Ladies Night (women drink free) → El Garito late
+Green season: mornings are typically sunny with clean offshore surf; rain, when it comes, usually lands ~2 p.m. for 1–2 hours ([costaricavibes](https://www.costaricavibes.com/weather-tamarindo/)). Morning slots for surf and ATVs are the ones that sell out.
 
 ---
 
@@ -40,7 +25,7 @@ Every school handles 6–7 by splitting across instructors at the per-person gro
 | **Blue Trailz** | $50–60 [likely outdated] ([source](https://costaricajourneys.com/?p=5437)) | $80–100 | $10–15/hr [verify] | Third-party pricing, unknown vintage. +506 2653-1705. |
 | **Kelly's Surf Shop** | "from $130" — almost certainly private rate [unverified] ([source](https://forevervacation.com/tamarindo/kellys-surf-shop)) | — | $10/day [likely outdated] | Schedules lessons around tides. |
 
-**Pick:** Tamarindo Surf School ($50 with full kit) or Iguana Surf ($56 + tax with the rental perk). Book Friday 8 a.m. and let the school shift for tide. Viator benchmark: from $45–50 ([source](https://www.viator.com/Tamarindo-tours/Surfing-Lessons/d24763-g26051-c32014)).
+**Pick:** Tamarindo Surf School ($50 with full kit) or Iguana Surf ($56 + tax with the rental perk). Morning slots book out first; let the school set the hour by tide (beginners want mid-to-high). Viator benchmark: from $45–50 ([source](https://www.viator.com/Tamarindo-tours/Surfing-Lessons/d24763-g26051-c32014)).
 
 ---
 
@@ -77,12 +62,12 @@ Street-legal and everywhere in town; normal traffic laws incl. DUI ([source](htt
 
 ## Where to go out — the weekly rotation
 
-Friday = **Crazy Monkey**; Saturday = **Pacifico + Sharky's Ladies Night**. Beer ₡1,500–2,500 (~$3.30–5.50), cocktails ₡4,000–6,000 (~$8.80–13) ([Iguana Surf nightlife guide](https://iguanasurf.net/blog/surfers-guide-tamarindo-nightlife/)). Most close ~2:30 a.m.
+A different bar "owns" each night. The trip's nights: **Saturday** is the big one (Pacifico "Wild Night," Sharky's Ladies Night, El Garito open); **Sunday** is quieter (Crazy Monkey "Sexy Sunday" pool party from 1:30 pm, Sharky's Beer Pong, Pacifico 2-for-1s; El Garito closed). Beer ₡1,500–2,500 (~$3.30–5.50), cocktails ₡4,000–6,000 (~$8.80–13) ([Iguana Surf nightlife guide](https://iguanasurf.net/blog/surfers-guide-tamarindo-nightlife/)). Most close ~2:30 a.m.
 
-- **Crazy Monkey Bar** — rooftop club, live Latin band, fire show. Friday 9 pm–2:30 am; ~$5–8 cover 9–11 pm [confirm at door] ([source](https://www.tripadvisor.com/ShowTopic-g309253-i1729-k5990731-Drink_prices-Tamarindo_Province_of_Guanacaste.html)).
-- **Pacifico Bar** — open-air reggaeton dance floor; Saturday "Wild Night," packed after 11; no cover reported [verify] ([source](https://villascostarica.com/destinations/tamarindo/night-life/)).
-- **Sharky's** — nightly themes: Fri 2-for-1 bomb shots, **Sat Ladies Night (women drink free)**; no cover; HH 4–6 ([source](https://nativeswaycostarica.com/tamarindo-nightlife/)).
-- **El Garito** — house/electronic, Wed–Sat; cover varies by event ([events calendar](https://www.elgaritotama.com/events-calendar/)).
+- **Crazy Monkey Bar** — rooftop club, live Latin band, fire show. Big night Friday 9 pm–2:30 am; **Sunday "Sexy Sunday" pool party from 1:30 pm**; ~$5–8 cover 9–11 pm [confirm at door] ([source](https://www.tripadvisor.com/ShowTopic-g309253-i1729-k5990731-Drink_prices-Tamarindo_Province_of_Guanacaste.html)).
+- **Pacifico Bar** — open-air reggaeton dance floor; "Wild Nights" Wed & **Saturday**, packed after 11; **Sunday 2-for-1 cocktails + beer buckets**; no cover reported [verify] ([source](https://villascostarica.com/destinations/tamarindo/night-life/)).
+- **Sharky's** — a theme every night: **Sat Ladies Night (women drink free), Sun Beer Pong**; no cover; HH 4–6; open latest ([source](https://nativeswaycostarica.com/tamarindo-nightlife/)).
+- **El Garito** — house/electronic, open **Wed–Sat only** (Saturday yes, Sunday closed); cover varies by event ([events calendar](https://www.elgaritotama.com/events-calendar/)).
 - **El Be! Beach Club** — sunset pre-game, $4 cocktails until 7 pm ([source](https://www.tripadvisor.com/Restaurant_Review-g309253-d7179990-Reviews-El_Be_Tamarindo_Beach_Club-Tamarindo_Province_of_Guanacaste.html)).
 - **Volcano Brewing Co.** — craft brewery, HH 4–7 pm 2-for-1 ([source](https://www.witchsrocksurfcamp.com/restaurant)).
 - A separate "Monkey Bar" appears defunct; La Barberia Pub is unverified.
@@ -111,11 +96,11 @@ Friday = **Crazy Monkey**; Saturday = **Pacifico + Sharky's Ladies Night**. Beer
 
 ## Book-now checklist
 
-- [ ] Surf lesson Fri a.m. — WhatsApp Iguana (+506 8800-7873) or Tamarindo Surf School; ask for a 6–7-person rate, let them set the hour by tide
-- [ ] ATV Sat 8:00–8:30 a.m. — Native's Way (+506 4000-3826) or GetYourGuide private group (free cancellation)
-- [ ] Golf carts ×2 Fri–Sat — Golf Carts Tamarindo (~$200 total); drivers 21+, physical licenses
-- [ ] Dinner reservations for 7 — El Mercadito Fri; Nogui's or Pangas Sat
-- [ ] Check El Garito Aug 22–23 lineup
+- [ ] Surf lesson (morning slot) — WhatsApp Iguana (+506 8800-7873) or Tamarindo Surf School; ask for a 6–7-person rate, let them set the hour by tide
+- [ ] ATV tour (8:00–8:30 a.m. departures) — Native's Way (+506 4000-3826) or GetYourGuide private group (free cancellation)
+- [ ] Golf carts ×2, Aug 22–23 — Golf Carts Tamarindo (~$200 total); drivers 21+, physical licenses
+- [ ] Dinner reservations for 7 — El Mercadito (+506 8804-1530), Nogui's, or Pangas
+- [ ] Check El Garito's Saturday Aug 22 lineup (closed Sundays)
 - [ ] Re-check forecast Aug 19–20
 - [ ] Confirm every [verify] price on WhatsApp — 13% IVA often extra
 
