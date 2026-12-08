@@ -48,9 +48,10 @@
   }
 
   /* ── Top band: headline + the three biggest ─────────────────────────── */
-  .band { display: grid; grid-template-columns: 516px repeat(3, 1fr); column-gap: 14px; height: 338px; }
+  /* Same 10-column grid as the wall: headline spans 4 columns, each top tile spans 2. */
+  .band { display: grid; grid-template-columns: repeat(10, 1fr); column-gap: 12px; height: 266px; }
 
-  header { display: flex; flex-direction: column; justify-content: space-between; padding-right: 30px; }
+  header { grid-column: span 4; display: flex; flex-direction: column; justify-content: space-between; padding: 0 30px 50px 0; }
   .label {
     display: flex; align-items: center; gap: 14px;
     font-weight: 500; font-size: 17px; letter-spacing: .3em; text-transform: uppercase; color: var(--ink);
@@ -59,7 +60,7 @@
   .label::after { content: ""; flex: 1; height: 1px; background: var(--rule); }
   h1 {
     font-family: "Anton", "Oswald", sans-serif; font-weight: 400; text-transform: uppercase;
-    font-size: 160px; line-height: .885; letter-spacing: .004em; margin-bottom: 5px; margin-left: -4px;
+    font-size: 134px; line-height: .8; letter-spacing: .004em; margin-bottom: 5px; margin-left: -3px; white-space: nowrap;
   }
 
   /* ── Tiles ──────────────────────────────────────────────────────────── */
@@ -75,13 +76,14 @@
   }
   .cap { text-transform: uppercase; color: var(--ink); }
 
+  .hero { grid-column: span 2; }
   .hero .cap {
-    font-family: "Anton", "Oswald", sans-serif; font-size: 31px; line-height: 1; letter-spacing: .025em;
-    height: 52px; padding-top: 15px;
+    font-family: "Anton", "Oswald", sans-serif; font-size: 27px; line-height: 1; letter-spacing: .03em;
+    height: 50px; padding-top: 13px;
   }
 
   .grid { display: grid; grid-template-columns: repeat(10, 1fr); gap: 0 12px; margin-top: 20px; }
-  .cell { height: 210px; }
+  .cell { height: 234px; }
   .cell .cap {
     font-weight: 700; font-size: 14.5px; line-height: 1.16; letter-spacing: .075em;
     height: 53px; padding: 9px 10px 0 0;
@@ -95,7 +97,7 @@
     <header>
       <div class="label">Isaiah King Creative</div>
       <div>
-        <h1>Worked<br>With</h1>
+        <h1>Worked With</h1>
       </div>
     </header>
   </div>
@@ -145,8 +147,8 @@
     return { w: w * m, h: h * m };
   }
   const BOX = {
-    hero: { k: 196, maxW: 330, maxH: 226 },
-    cell: { k: 100, maxW: 141, maxH: 122 }
+    hero: { k: 150, maxW: 280, maxH: 170 },
+    cell: { k: 104, maxW: 141, maxH: 138 }
   };
 
   function tile(name, kind) {
