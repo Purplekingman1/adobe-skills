@@ -7,12 +7,11 @@
   Personal one-sheet. 16:9, 1920×1080.
   Dark by default; add ?theme=light (or set data-theme="light" on <html>) for the light version.
 
-  LOGOS: tiles read from logos/<slug>.svg (or .png / .jpg).
-  Optional theme-specific files win when present:
-    logos/<slug>--dark.svg|png   (official reversed/knockout version for the dark sheet)
-    logos/<slug>--light.svg|png  (version for the light sheet)
-  The list of which files exist is in logos/manifest.js (rerun make-manifest.py after changes). Any name without a file
-  is set in type in the same tile, so nothing is ever missing.
+  LOGOS live in logos/<slug>.svg|png and are listed in logos/manifest.js
+  (run `python3 make-manifest.py` after adding or replacing a file).
+  Theme-specific files win when present: logos/<slug>--dark.* / logos/<slug>--light.*
+  Logos are never recolored: each sits on a white plate so it shows exactly as the brand supplies it.
+  A name with no file falls back to type on the same plate, so nothing is ever missing.
 -->
 <style>
   @font-face { font-family: "Anton"; src: url(fonts/anton-latin-400-normal.woff2) format("woff2"); font-weight: 400; }
@@ -20,21 +19,21 @@
   @font-face { font-family: "Oswald"; src: url(fonts/oswald-latin-700-normal.woff2) format("woff2"); font-weight: 700; }
 
   :root {
-    --bg: #0b0b0c;
-    --tile: #ffffff;          /* logo plate: true colors, nothing recolored */
-    --tile-line: #ffffff;
-    --tile-ink: #111112;      /* typeset names sit on the same plate */
-    --ink: #f4f2ee;
-    --muted: #8d8b87;
-    --accent: #f4f2ee;
+    --bg: #09090a;
+    --ink: #f5f3ee;
+    --muted: #8a8884;
+    --rule: #2a2a2d;
+    --plate: #ffffff;
+    --plate-line: transparent;
+    --plate-ink: #0d0d0e;
   }
   [data-theme="light"] {
-    --bg: #f3f1ec;
-    --tile: #ffffff;
-    --tile-line: #dcd8d0;
-    --tile-ink: #111112;
-    --ink: #111112;
-    --muted: #77746e;
+    --bg: #eceae4;
+    --ink: #0d0d0e;
+    --muted: #6f6c66;
+    --rule: #cfccc4;
+    --plate: #ffffff;
+    --plate-line: #dad6cd;
   }
 
   * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -42,113 +41,138 @@
   @page { size: 1920px 1080px; margin: 0; }
 
   .sheet {
-    width: 1920px; height: 1080px;
+    width: 1920px; height: 1080px; overflow: hidden;
     background: var(--bg); color: var(--ink);
-    padding: 64px 80px 64px;
-    display: flex; flex-direction: column;
-    overflow: hidden;
+    padding: 52px 60px 0;
     font-family: "Oswald", "Arial Narrow", sans-serif;
   }
 
-  header { display: flex; align-items: flex-end; justify-content: space-between; margin-bottom: 36px; }
+  /* ── Top band: headline + the three biggest ─────────────────────────── */
+  .band { display: grid; grid-template-columns: 516px repeat(3, 1fr); column-gap: 14px; height: 338px; }
+
+  header { display: flex; flex-direction: column; justify-content: space-between; padding-right: 30px; }
   .label {
-    font-weight: 500; font-size: 20px; letter-spacing: .28em; text-transform: uppercase;
-    color: var(--muted); margin-bottom: 10px;
+    display: flex; align-items: center; gap: 14px;
+    font-weight: 500; font-size: 17px; letter-spacing: .3em; text-transform: uppercase; color: var(--ink);
+    padding-top: 2px; white-space: nowrap;
   }
+  .label::after { content: ""; flex: 1; height: 1px; background: var(--rule); }
   h1 {
-    font-family: "Anton", "Oswald", sans-serif; font-weight: 400;
-    font-size: 120px; line-height: .86; letter-spacing: .005em; text-transform: uppercase;
+    font-family: "Anton", "Oswald", sans-serif; font-weight: 400; text-transform: uppercase;
+    font-size: 160px; line-height: .885; letter-spacing: .004em; margin-bottom: 5px; margin-left: -4px;
   }
 
-  .wall { flex: 1; display: flex; flex-direction: column; gap: 14px; min-height: 0; }
-  .top  { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; height: 236px; }
-  .grid { flex: 1; display: grid; grid-template-columns: repeat(6, 1fr); grid-auto-rows: 1fr; gap: 14px; min-height: 0; }
-
-  .tile {
-    position: relative; background: var(--tile); border: 1px solid var(--tile-line);
+  /* ── Tiles ──────────────────────────────────────────────────────────── */
+  .tile { display: flex; flex-direction: column; min-width: 0; }
+  .plate {
+    flex: 1; min-height: 0; background: var(--plate); border: 1px solid var(--plate-line); border-radius: 3px;
     display: flex; align-items: center; justify-content: center; overflow: hidden;
   }
-  /* consistent logo box: same max footprint in every tile of a row */
-  .tile img { display: block; max-width: 62%; max-height: 64%; width: auto; height: auto; object-fit: contain; }
-  .top .tile img { max-width: 58%; max-height: 66%; }
-  .tile img.wide { max-height: 44%; }        /* very wide wordmarks */
-  .top .tile img.wide { max-height: 40%; }
-  .tile img.square { max-height: 80%; }    /* crests/shields: give them the height wordmarks get in width */
-  .top .tile img.square { max-height: 74%; }
-
-  .name {
-    font-family: "Anton", "Oswald", sans-serif; text-transform: uppercase; text-align: center;
-    line-height: 1.02; letter-spacing: .02em; padding: 0 14px; color: var(--tile-ink);
-    font-size: 27px;
+  .plate img { display: block; flex: none; }
+  .plate .fallback {
+    font-family: "Anton", sans-serif; text-transform: uppercase; text-align: center; color: var(--plate-ink);
+    font-size: 24px; line-height: 1; padding: 0 12px;
   }
-  .top .name { font-size: 56px; }
+  .cap { text-transform: uppercase; color: var(--ink); }
+
+  .hero .cap {
+    font-family: "Anton", "Oswald", sans-serif; font-size: 31px; line-height: 1; letter-spacing: .025em;
+    height: 52px; padding-top: 15px;
+  }
+
+  .grid { display: grid; grid-template-columns: repeat(10, 1fr); gap: 0 12px; margin-top: 20px; }
+  .cell { height: 210px; }
+  .cell .cap {
+    font-weight: 700; font-size: 14.5px; line-height: 1.16; letter-spacing: .075em;
+    height: 53px; padding: 9px 10px 0 0;
+  }
 </style>
 <script src="logos/manifest.js"></script>
 </head>
 <body>
 <div class="sheet">
-  <header>
-    <div>
+  <div class="band" id="band">
+    <header>
       <div class="label">Isaiah King Creative</div>
-      <h1>Worked With</h1>
-    </div>
-  </header>
-  <main class="wall">
-    <section class="top" id="top"></section>
-    <section class="grid" id="grid"></section>
-  </main>
+      <div>
+        <h1>Worked<br>With</h1>
+      </div>
+    </header>
+  </div>
+  <div class="grid" id="grid"></div>
 </div>
 
 <script>
+  /* Biggest first. The first three are the hero tiles. Keep this order. */
   const NAMES = [
-    "FIFA World Cup", "NFL", "Netflix", "FIFA", "Prime Video", "Team USA", "FIFA Club World Cup",
-    "Golden State Warriors", "Chicago Bulls", "New England Patriots", "Los Angeles Rams",
-    "Los Angeles Chargers", "LA Clippers", "MLS", "FIBA", "GitHub", "Hennessy", "X Games", "NWSL",
-    "Seattle Sounders FC", "Angel City FC", "San Diego Wave FC", "LA Sparks", "CFL", "Chime",
-    "Sol de Janeiro", "EMPIRE", "USA Football", "Aspire with Emma Grede", "Almost Friday Media",
-    "LMU Basketball", "Girls Academy", "Voxel51"
+    "FIFA World Cup", "NFL", "Netflix",
+    "FIFA", "Prime Video", "Team USA", "FIFA Club World Cup", "Golden State Warriors",
+    "Chicago Bulls", "New England Patriots", "Los Angeles Rams", "Los Angeles Chargers", "LA Clippers",
+    "MLS", "FIBA", "GitHub", "Hennessy", "X Games", "NWSL", "Seattle Sounders FC", "Angel City FC",
+    "San Diego Wave FC", "LA Sparks", "CFL", "Chime", "Sol de Janeiro", "EMPIRE", "USA Football",
+    "Aspire with Emma Grede", "Almost Friday Media", "LMU Basketball", "Girls Academy", "Voxel51"
   ];
+
+  /* Optical tuning per logo: z = size multiplier (1 = default). Nothing here changes a logo's artwork. */
+  const TUNE = {
+    "github":              { z: 0.88 },
+    "almost-friday-media": { z: 0.90 },
+    "cfl":                 { z: 0.95 },
+    "fifa-club-world-cup": { z: 0.95 },
+    "aspire-with-emma-grede": { z: 1.10 },
+    "hennessy":            { z: 1.12 },
+    "team-usa":            { z: 1.07 },
+    "sol-de-janeiro":      { z: 1.07 }
+  };
 
   const params = new URLSearchParams(location.search);
   const theme = params.get("theme") || document.documentElement.dataset.theme || "dark";
   document.documentElement.dataset.theme = theme;
 
   const slug = n => n.toLowerCase().replace(/&/g, "and").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
-  const files = window.LOGO_FILES || {};   // { slug: ["x.svg", "x--dark.png", ...] }
+  const files = window.LOGO_FILES || {};
 
-  function pickFile(s) {
-    const have = files[s] || [];
-    const pref = [`${s}--${theme}.svg`, `${s}--${theme}.png`, `${s}.svg`, `${s}.png`, `${s}.jpg`];
-    return pref.find(f => have.includes(f));
+  function pick(s) {
+    const have = files[s] || {};
+    const f = [`${s}--${theme}.svg`, `${s}--${theme}.png`, `${s}.svg`, `${s}.png`].find(k => k in have);
+    return f ? { file: f, ratio: have[f] } : null;
   }
 
-  function tile(name) {
-    const el = document.createElement("div");
-    el.className = "tile";
-    el.dataset.name = name;
-    const f = pickFile(slug(name));
-    const typeset = () => {
-      el.innerHTML = "";
-      const t = document.createElement("div");
-      t.className = "name"; t.textContent = name;
-      el.appendChild(t);
-    };
-    if (f) {
+  /* Equal-area sizing: every logo gets roughly the same visual mass, then is clamped to its plate. */
+  function fit(ratio, box, z) {
+    let w = box.k * Math.sqrt(ratio) * z, h = box.k / Math.sqrt(ratio) * z;
+    const m = Math.min(1, (box.maxW * Math.max(1, z)) / w, (box.maxH * Math.max(1, z)) / h);
+    return { w: w * m, h: h * m };
+  }
+  const BOX = {
+    hero: { k: 196, maxW: 330, maxH: 226 },
+    cell: { k: 100, maxW: 141, maxH: 122 }
+  };
+
+  function tile(name, kind) {
+    const s = slug(name), el = document.createElement("div");
+    el.className = "tile " + kind; el.dataset.name = name;
+    const plate = document.createElement("div"); plate.className = "plate";
+    const logo = pick(s);
+    const typeset = () => { plate.innerHTML = `<div class="fallback"></div>`; plate.firstChild.textContent = name; el.dataset.typeset = "1"; };
+    if (logo) {
+      const t = TUNE[s] || {};
+      const { w, h } = fit(t.r || logo.ratio, BOX[kind], t.z || 1);
       const img = new Image();
-      img.alt = name;
-      img.onload = () => {
-        const r = img.naturalWidth / img.naturalHeight;
-        if (r > 3.2) img.classList.add("wide"); else if (r < 1.5) img.classList.add("square");
-      };
-      img.onerror = typeset;
-      img.src = "logos/" + f;
-      el.appendChild(img);
+      img.alt = name + " logo"; img.onerror = typeset;
+      if (t.r) { img.style.height = h + "px"; img.style.width = h * logo.ratio + "px"; }   /* art narrower/wider than its file canvas */
+      else { img.style.width = w + "px"; img.style.height = h + "px"; }
+      if (t.y) img.style.transform = `translateY(${t.y}px)`;
+      img.src = "logos/" + logo.file;
+      plate.appendChild(img);
     } else typeset();
+    const cap = document.createElement("div"); cap.className = "cap"; cap.textContent = name;
+    el.append(plate, cap);
     return el;
   }
 
-  const topRow = document.getElementById("top"), grid = document.getElementById("grid");
-  NAMES.forEach((n, i) => (i < 3 ? topRow : grid).appendChild(tile(n)));
+  const band = document.getElementById("band"), grid = document.getElementById("grid");
+  NAMES.forEach((n, i) => (i < 3 ? band : grid).appendChild(tile(n, i < 3 ? "hero" : "cell")));
 </script>
 </body>
 </html>
