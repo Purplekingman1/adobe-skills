@@ -30,9 +30,6 @@ window.LOGO_FILES = {
  "fifa-world-cup": {
   "fifa-world-cup.svg": 0.6482
  },
- "fifa": {
-  "fifa.svg": 3.0488
- },
  "girls-academy": {
   "girls-academy.png": 2.6839
  },
